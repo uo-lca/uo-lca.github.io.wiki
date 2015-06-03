@@ -1,1 +1,20 @@
-Welcome to the uo-lca.github.io wiki!
+Used Oil LCA is an online tool to facilitate life cycle assessment of used motor oil in California.
+Life cycle is modeled with the following constructs.
+
+* [[Fragment]]
+* [[Scenario]]
+
+## Project Origin
+
+In 2009 the California Senate passed a law, known as SB 546, which changed how the state regulated the management of used motor oil. In order to support future policy making, the bill required the state to perform a life cycle assessment of the used oil management system in place. That study was conducted by researchers at the University of California, Santa Barbara, in collaboration with a group of industry stakeholders, a panel of critical reviewers, and several consulting firms. The study was overseen by the California Department of Resources Recycling and Recovery (CalRecycle). The study resulted in a number of technical documents available online:
+
+* UCSB: [Used Oil LCA Report](http://www.calrecycle.ca.gov/publications/Detail.aspx?PublicationID=1465)
+* ICF: [Direct Impacts Model and Distributional Impacts + CBA](http://www.calrecycle.ca.gov/publications/Detail.aspx?PublicationID=1467)
+* Kline: California Lubricants Segmented Market Analysis [Consumption](http://www.calrecycle.ca.gov/publications/Detail.aspx?PublicationID=1511) and [Recoverability](http://www.calrecycle.ca.gov/publications/Detail.aspx?PublicationID=1512)
+* Solomon: Rerefining effects on [Virgin Crude Oil Refining](http://www.calrecycle.ca.gov/publications/Detail.aspx?PublicationID=1481)
+* Critical Review [Report](http://www.calrecycle.ca.gov/publications/Detail.aspx?PublicationID=1468)
+
+Upon completion in July of 2013, 
+it was desirable for the resulting technical report to be accompanied by an interactive version of the inventory model that was created for the study. However, existing technologies fell short of the agency's requirements for transparency, cost, and ease of use. A new project was conceived to enable the study's results to be published openly and at zero cost to data users and members of the public. That project (DRR-13026) began in September, 2013 and concludes in September, 2015. 
+
+![Antelope](img/antelope-small-AL.png)is the nickname of the deliverable software elements and specifications for that project.
