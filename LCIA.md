@@ -35,15 +35,16 @@ The Fragment LCIA view contains waterfall charts showing LCIA results for a frag
 Scenario selection is constrained to those scenarios whose top-level fragment is the selected fragment.
 
 Each active LCIA method has a panel containing waterfall charts for each selected scenario. A waterfall 
-chart shows the cumulative LCIA result at each stage of the selected fragment's life cycle.  
+chart shows the cumulative LCIA result at each stage of the selected fragment's life cycle.
+  
 Lifecycle stages form the vertical axis of each chart, such that the first stage is at the top and the last stage is at the bottom. 
 The horizontal axis represents LCIA result, given in the method's quantitative reference unit. 
 Its range is consistent across scenarios to facilitate comparison. 
-In every chart, the LCIA result starts at 0 and accumulates at each stage. A positive result is represented with a bar that
-starts on the left and ends on the right, while a
-negative result starts on the right and ends on the left. The end of one bar is connected to the start of the 
-next bar. The end of the last bar intersects with the horizontal axis to indicate the end result.
 
+A stage having a positive result is represented with a bar that
+starts on the left and ends on the right, while a
+negative result starts on the right and ends on the left. The first bar always starts with result = 0. The end of each bar is connected to the start of the 
+next bar until the last bar whose end connects with the horizontal axis to indicate the end result.
 
 ### Process LCIA
 
@@ -64,6 +65,8 @@ Click on the Flow Details button to navigate to the LCIA Flow Details view.
 ### LCIA Flow Details
 
 This view displays elementary process flows and scenario parameters that override default emission/dissipation factors. 
+
+Scenario parameters are presented in two parameter grids; one for emission factors and another for dissipation factors. If you have access to update the scenario, then you can edit parameter values in these grids. See [[Editing Parameters]]. 
  
 
 
