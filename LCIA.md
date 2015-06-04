@@ -21,6 +21,9 @@ click on the **ILCD Reference** LCIA Method Data Set link.
 Characterization factors associate impact factors with elementary flows. 
 An elementary flow is material or energy that is directly input to or output from the environment.
 
+In the LCIA method view, the LCIA Characterization Factors panel contains a grid displaying characterization factors with LCIA factor parameters. Select a scenario to see its parameters. If you own the selected scenario, you may edit the parameters
+(see [[Editing Parameters]]).
+
 ## LCIA Result
 
 An LCIA result is impact measured in the common unit of the LCIA method's reference quantity. The result is computed by 
@@ -68,7 +71,6 @@ This view displays elementary process flows and scenario parameters that overrid
 
 Scenario parameters are presented in two parameter grids; one for emission factors and another for dissipation factors. If you have access to update the scenario, then you can edit parameter values in these grids. See [[Editing Parameters]]. 
  
-
 
 
 
