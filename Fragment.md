@@ -13,27 +13,19 @@ This view displays fragment nodes and edges with a sankey diagram. Hover over a 
  type and name.
 
 ### Node Types ###
-<span style="background-color:#8da0cb">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
 A **Process** node represents a unit process transforming input flows into output flows within the system boundary.
 Click on a process node to navigate to the Process Instance view.
 
-<span style="background-color:#66c2a5">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
 A **Sub-Fragment** node represents another fragment within the current fragment. Click on a sub-fragment node to navigate to an
 expanded view of the sub-fragment.
 
-<span style="background-color:#fc8d62">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
 An **InputOutput** node represents an input or output flow exchanged with the external world.
 
 ### Links ###
 
 Sankey diagram links represent flows within the system. Hover over a link to see the flow name and its magnitude.
-Flow direction is from left to right.
+Flow direction is from left to right. Flows with positive magnitude are tan colored, while negative flows are colored grey.
 
-<span style="background-color:#e5c494">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-Flows with positive magnitude.
-
-<span style="background-color:#b3b3b3">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-Flows with negative magnitude.
 
 
 

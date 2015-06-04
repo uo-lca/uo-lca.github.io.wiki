@@ -7,49 +7,7 @@ An LCIA method defines a methodology for assessing a particular type of potentia
 The impact category indicator and reference quantity specify how impact is quantified.
 
 LCIA methods are activated in the Used Oil LCA tool by checking boxes in the **Active** column of the LCIA Methods 
-table on the tool's default view (Home). LCIA methods are color coded by impact category as follows.
-
-<span style="background-color:#efedf5">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-Abiotic resource depletion
-
-<span style="background-color:#edf8b1">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-Acidification
-
-<span style="background-color:#e0f3db">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-Aquatic eco-toxicity
-
-<span style="background-color:#e5f5e0">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-Aquatic Eutrophication
-
-<span style="background-color:#e5f5e0">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-Biotic resource depletion
-        
-<span style="background-color:#fee0d2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-Cancer human health effects
-
-<span style="background-color:#ffeda0">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-Climate change
-
-<span style="background-color:#deebf7">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-Ionizing radiation
-
-<span style="background-color:#fff7bc">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-Land use
-
-<span style="background-color:#e5f5f9">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-Non-cancer human health effects
-
-<span style="background-color:#ece2f0">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-Ozone depletion
-
-<span style="background-color:#edf8b1">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-Photochemical ozone creation
-
-<span style="background-color:#f0f0f0">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-Respiratory inorganics
-
-<span style="background-color:#e5f5e0">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-Terrestrial Eutrophication
+table on the tool's default view (Home). LCIA methods are color coded by impact category.
 
 Click on an LCIA method name to navigate to the LCIA Method view.
 This view displays important LCIA method attributes and characterization factors. 
