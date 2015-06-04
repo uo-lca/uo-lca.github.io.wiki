@@ -35,9 +35,15 @@ The Fragment LCIA view contains waterfall charts showing LCIA results for a frag
 Scenario selection is constrained to those scenarios whose top-level fragment is the selected fragment.
 
 Each active LCIA method has a panel containing waterfall charts for each selected scenario. A waterfall 
-chart shows the cumulative LCIA result at each stage of the selected fragment's life cycle. 
-Fragment stages form the vertical axis of each chart. The horizontal axis represents impact quantity. Its range is 
-consistent across scenarios to facilitate comparison. 
+chart shows the cumulative LCIA result at each stage of the selected fragment's life cycle.  
+Lifecycle stages form the vertical axis of each chart, such that the first stage is at the top and the last stage is at the bottom. 
+The horizontal axis represents LCIA result, given in the method's quantitative reference unit. 
+Its range is consistent across scenarios to facilitate comparison. 
+In every chart, the LCIA result starts at 0 and accumulates at each stage. A positive result is represented with a bar that
+starts on the left and ends on the right, while a
+negative result starts on the right and ends on the left. The end of one bar is connected to the start of the 
+next bar. The end of the last bar intersects with the horizontal axis to indicate the end result.
+
 
 ### Process LCIA
 
