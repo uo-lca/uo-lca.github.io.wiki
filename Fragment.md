@@ -3,7 +3,7 @@ A life cycle inventory fragment is a piece of a life cycle inventory model.  A f
 	"system boundary" defined by the nodes it contains.  Input or output flows cross the system boundary.
 
 
-![Fragment Sankey Diagram](/img/UOM-fragment.png)
+![Fragment Sankey Diagram](https://github.com/uo-lca/uo-lca.github.io/blob/master/img/UOM-fragment.png)
 
 **A Fragment showing the top level of the Used Oil Management LCI model.**
 
