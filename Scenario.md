@@ -1,8 +1,10 @@
-A scenario is composed of a top-level [[fragment]] and a list of parameters of various types. The LCA Tool contains the following two scenarios which are visible to all users.
+#Scenario
+
+An LCA scenario is composed of a top-level [[fragment]] and a list of parameters of various types. The LCA Tool contains the following two scenarios which are visible to all users.
 * Model Base Case
 * Default Scenario
 
-### Scenario Parameters
+## Scenario Parameters
 
 Scenario parameters are used to vary the base version of the fragment model. 
 Parameters affect [[LCIA]] computation in different ways depending on type.

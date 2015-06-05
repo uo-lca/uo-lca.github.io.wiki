@@ -1,8 +1,6 @@
+#Used Oil LCA Wiki
+ 
 Used Oil LCA is an online tool to facilitate life cycle assessment of used motor oil in California.
-Life cycle is modeled with the following constructs.
-
-* [[Fragment]]
-* [[Scenario]]
 
 ## Project Origin
 
@@ -18,3 +16,14 @@ Upon completion in July of 2013,
 it was desirable for the resulting technical report to be accompanied by an interactive version of the inventory model that was created for the study. However, existing technologies fell short of the agency's requirements for transparency, cost, and ease of use. A new project was conceived to enable the study's results to be published openly and at zero cost to data users and members of the public. That project (DRR-13026) began in September, 2013 and concludes in September, 2015. 
 
 ![Antelope](https://github.com/uo-lca/uo-lca.github.io/blob/master/img/antelope-small-AL.png) is the nickname of the deliverable software elements and specifications for that project.
+
+## Home View
+
+The **Used Oil LCA** Home view lists scenarios (see [[Scenario]]) and [[LCIA]] methods. 
+
+All users may browse public scenarios. Authorized users may create, update, and delete their own scenarios. 
+If you are an authorized user, the scenario table contains buttons that allow you to perform those operations.
+
+LCIA Methods may be activated and deactivated in the Home view. 
+When you navigate to another view, only active LCIA methods will be shown.  
+This is a local setting and will not affect the selections seen by other users.
