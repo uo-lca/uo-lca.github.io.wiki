@@ -51,7 +51,7 @@ next bar until the last bar whose end connects with the horizontal axis to indic
 
 ### Process LCIA
 
-The [[Process]] LCIA view displays LCIA results for one scenario selection and one process selection. 
+The Process LCIA view displays LCIA results for one [[scenario]] selection and one [[process]] selection. 
 
 ### LCIA Flow Details
 
