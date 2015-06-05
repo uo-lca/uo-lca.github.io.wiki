@@ -1,4 +1,4 @@
-#Used Oil LCA Wiki
+#Used Oil LCA
  
 Used Oil LCA is an online tool to facilitate life cycle assessment of used motor oil in California.
 
@@ -25,5 +25,4 @@ All users may browse public scenarios. Authorized users may create, update, and 
 If you are an authorized user, the scenario table contains buttons that allow you to perform those operations.
 
 LCIA Methods may be activated and deactivated in the Home view. 
-When you navigate to another view, only active LCIA methods will be shown.  
-This is a local setting and will not affect the selections seen by other users.
+When you navigate to another view, only active LCIA methods will be shown.  This is a local setting and will not affect the selections seen by other users.
