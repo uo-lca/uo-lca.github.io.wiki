@@ -1,5 +1,3 @@
-# View Navigation
-
 **Used Oil LCA** is a single page web application with multiple views. When you first open the application, it automatically navigates to the home view. The main views are listed on the left side of the navigation bar at the top of the page. 
 Select a view to navigate there. Each view contains links to other views.
 
@@ -9,7 +7,7 @@ Whenever you navigate to a view, the route is appended to the web app URL after 
 
 Route | View
 ----- | ----
-#/home | [[Used Oil LCA Home | home-view]]     
+#/home | [[Used Oil LCA Home | Home#home-view]]     
 #/home/fragment-lcia |  Fragment LCIA in top-level comparison mode
 #/home/fragment-sankey | Fragment Flows
 #/home/fragment-sankey/fragment-lcia | Fragment LCIA in fragment navigation mode
