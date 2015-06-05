@@ -6,4 +6,4 @@ If the process Data Source is private, then its flows are not displayed, and onl
 
 If the data source is not private, each active LCIA method with positive results has a bar chart showing positive impacts associated with the selected process flows. In each bar chart, elementary flows are sorted in descending order by LCIA result. Positive results too small to display are grouped together as Aggregate flow.
 
-Click on the Flow Details button to navigate to the [[LCIA Flow Details | LCIA#flow-details]] view.
+Click on the Flow Details button to navigate to the [[LCIA Flow Details | LCIA#lcia-flow-details]] view.
