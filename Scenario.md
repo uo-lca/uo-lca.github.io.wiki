@@ -1,5 +1,3 @@
-#Scenario
-
 An LCA scenario is composed of a top-level [[fragment]] and a list of parameters of various types. The LCA Tool contains the following two scenarios which are visible to all users.
 * Model Base Case
 * Default Scenario
