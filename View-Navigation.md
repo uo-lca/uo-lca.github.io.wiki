@@ -9,7 +9,7 @@ Whenever you navigate to a view, the route is appended to the web app URL after 
 
 Route | View
 ----- | ----
-#/home | Used Oil LCA [[Home]]          
+#/home | [[Used Oil LCA Home | home-view]]     
 #/home/fragment-lcia |  Fragment LCIA in top-level comparison mode
 #/home/fragment-sankey | Fragment Flows
 #/home/fragment-sankey/fragment-lcia | Fragment LCIA in fragment navigation mode
