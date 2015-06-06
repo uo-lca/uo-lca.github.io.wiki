@@ -1,4 +1,4 @@
-In life cycle assessment, a **process** is a set of interrelated or interacting activities that transforms inputs into outputs. Process attributes and [[LCIA results | LCIA#lcia-result]] are displayed in both the **Process LCIA** and **Process Instance** views. 
+In life cycle assessment, a **process** is a set of interrelated or interacting activities that transforms inputs into outputs. Process attributes and [[LCIA results | LCIA#lcia-result]] are displayed in both the **Process LCIA** and **Process Instance** views. LCIA in the Process Instance view applies the activity level from fragment navigation in the previous view ([[Fragment Flows | Fragment#fragment-flows]]). 
 
 The **ILCD Reference** link opens the ILCD Process data set in a separate page.
 
