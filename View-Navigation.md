@@ -11,7 +11,7 @@ Route | View
 #/home/fragment-lcia |  [[Fragment LCIA | Fragment#fragment-lcia]] in top-level comparison mode
 #/home/fragment-sankey | [[Fragment Flows | Fragment#fragment-flows]]
 #/home/fragment-sankey/fragment-lcia | [[Fragment LCIA | Fragment#fragment-lcia]] in fragment navigation mode
-#/home/fragment-sankey/process-instance/*fragmentFlowID* | Process Instance
+#/home/fragment-sankey/process-instance/*fragmentFlowID* | [[Process]] Instance
 #/home/fragment-sankey/process-instance/*fragmentFlowID*/flow-param/*processID*/*lciaMethodID* | [[LCIA Flow Details | LCIA#lcia-flow-details]]
 #/home/lcia-method/*lciaMethodID* | [[LCIA Method | LCIA#lcia-method]]
 #/home/process-lcia | [[Process LCIA | LCIA#process-lcia]]
