@@ -19,7 +19,7 @@ it was desirable for the resulting technical report to be accompanied by an inte
 
 ## Home View
 
-The **Used Oil LCA** Home view lists scenarios (see [[Scenario]]) and [[LCIA]] methods. 
+The **Used Oil LCA** Home view lists [[scenarios | Scenario]] and [[LCIA methods | LCIA#lcia-method]]. 
 
 All users may browse public scenarios. Authorized users may create, update, and delete their own scenarios. 
 If you are an authorized user, the scenario table contains buttons that allow you to perform those operations.
