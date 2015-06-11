@@ -12,12 +12,16 @@ A life cycle inventory fragment is a piece of a life cycle inventory model.  A f
 This view displays fragment nodes and edges with a sankey diagram. Hover over a node to see a tool-tip displaying the node
  type and name.
 
+**Activity Level** is initialized to the activity level defined in the current [[scenario]] and is 
+multiplied by node weight during fragment navigation. 
+
 ### Node Types ###
 A **Process** node represents a unit process transforming input flows into output flows within the system boundary.
 Click on a process node to navigate to the [[Process]] Instance view.
 
-A **Sub-Fragment** node represents another fragment within the current fragment. Click on a sub-fragment node to navigate to an
-expanded view of the sub-fragment.
+A **Sub-Fragment** node represents another fragment within the current fragment. Click on a sub-fragment node to navigate to an expanded view of the sub-fragment. 
+
+After navigating to a sub-fragment, the previous fragment will be added to **Fragment** breadcrumbs. You can navigate back to a prior state by clicking on one of the breadcrumbs. This will restore the activity level for that fragment navigation state.
 
 An **InputOutput** node represents an input or output flow exchanged with the external world.
 
