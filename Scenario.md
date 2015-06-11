@@ -1,6 +1,6 @@
 An LCA scenario is composed of a top-level [[fragment]], an activity level, and a list of parameters of various types. 
 
-The scenario's activity level is the initial activity level at the top-level fragment. Activity level is applied during [[fragment]] navigation.
+The scenario's activity level is the initial activity level at the top-level fragment. Activity level is applied during navigation in the [[Fragment Flows | Fragment#fragment-flows]] view.
 
 The LCA Tool contains the following two scenarios which are visible to all users.
 * Model Base Case
