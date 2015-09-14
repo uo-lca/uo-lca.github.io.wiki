@@ -23,6 +23,9 @@ A **Sub-Fragment** node represents another fragment within the current fragment.
 
 After navigating to a sub-fragment, the previous fragment will be added to **Fragment** breadcrumbs. You can navigate back to a prior state by clicking on one of the breadcrumbs. This will restore the activity level for that fragment navigation state.
 
+Fragment Breadcrumbs:
+![Fragment Breadcrumbs](https://github.com/uo-lca/uo-lca.github.io/blob/master/img/fragment-breadcrumbs.png)
+
 An **InputOutput** node represents an input or output flow exchanged with the external world.
 
 ### Links ###
