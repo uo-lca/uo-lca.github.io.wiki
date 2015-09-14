@@ -1,6 +1,6 @@
 #Used Oil LCA
  
-Used Oil LCA is an online tool to facilitate life cycle assessment of used motor oil in California.
+Used Oil LCA is an online tool to facilitate life cycle assessment of used motor oil in California. The tool also showcases technology developed under the project for the sharing and interactive publication of LCA studies.
 
 ## Project Origin
 
@@ -26,3 +26,17 @@ If you are an authorized user, the scenario table contains buttons that allow yo
 
 LCIA Methods may be activated and deactivated in the Home view. 
 When you navigate to another view, only active LCIA methods will be shown.  This is a local setting and will not affect the selections seen by other users.
+
+## Navigation Bar
+
+At the top of the screen is the Navigation Bar, which includes links to all the major features of the tool:
+ * **Used Oil LCA** -- home page
+ * [[Fragment Flows | Fragment#fragment-flows]] -- Interactive Sankey diagram depicting the inventory model
+ * [[Scenario LCIA Results | Scenario#scenario-lcia-results]] -- Top-level comparison of LCIA scores for different scenarios
+ * [[Composition Profiles | Composition]] -- Profiles of the trace element composition of different fuels combusted in the model
+ * [[LCIA Comparison | LCIA-Comparison ]] -- View and Compare different components of the model under different scenarios.
+
+## Information Boxes
+
+![Info Boxes](https://github.com/uo-lca/uo-lca.github.io/blob/master/img/info-box-hilight.png) At the far right edge of the navigation bar is a button to toggle the display of Information Boxes on every view.  These boxes provide contextual documentation of each element in the app.
+
