@@ -14,6 +14,7 @@ Parameters affect [[LCIA]] computation in different ways depending on type.
 Parameter Types:
 
 * Dependency : A dependency parameter overrides the amount of fragment flow that is input to or output from a process node.
+* Flow Property : sets flow properties such as trace element composition values.
 * Process Emission : overrides a process flow emission factor.
 * Process Dissipation : overrides a process flow dissipation factor.
 * LCIA Factor : overrides a characterization factor provided by an LCIA method.
