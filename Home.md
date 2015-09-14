@@ -38,5 +38,7 @@ At the top of the screen is the Navigation Bar, which includes links to all the 
 
 ## Information Boxes
 
-![Info Boxes](https://github.com/uo-lca/uo-lca.github.io/blob/master/img/info-box-hilight.png) At the far right edge of the navigation bar is a button to toggle the display of Information Boxes on every view.  These boxes provide contextual documentation of each element in the app.
+![Info Boxes](https://github.com/uo-lca/uo-lca.github.io/blob/master/img/info-box-hilight.png) 
+
+At the far right edge of the navigation bar is a button to toggle the display of Information Boxes on every view.  These boxes provide contextual documentation of each element in the app.  Click the button to turn on info boxes.
 
