@@ -2,7 +2,7 @@ In life cycle assessment, a **process** is a set of interrelated or interacting 
 
 ## Process Instance
 
-The Process Instance view is entered by clicking on a blue process node in the [[fragment Sankey | Fragment/fragment-flows]] view.  Here you see details about the process, including its activity level, general comments, and a link to the ILCD reference.  The **ILCD Reference** link opens the ILCD Process data set in a separate page.
+The Process Instance view is entered by clicking on a blue process node in the [[fragment Sankey | Fragment#fragment-flows]] view.  Here you see details about the process, including its activity level, general comments, and a link to the ILCD reference.  The **ILCD Reference** link opens the ILCD Process data set in a separate page.
 
 ### Fragment Flows Table
 
