@@ -46,7 +46,7 @@ Each disposal route is a distinct unit process in the model. Therefore, we can u
 
 1. Now change the disposition assumptions.  Visit the home screen and *clone* your variant scenario.  Name the newly created variant "Informal Management II".
 
-1. In the newly created scenario, visit Fragment Flows and edit the parameters of the "Storm Drain (splitter)" process.  Change the "Dry Weather Diversion" parameter from 0.2 to 0.5 (since we are entering a prolonged drought, there may be more opportunities to employ dry weather diversion for storm drain flows).
+1. In the newly created scenario, visit Fragment Flows and edit the parameters of the "Storm Drain (splitter)" process.  Change the "Dry Weather Diversion" parameter from 0.2 to 0.5 (since we are entering a prolonged drought, there may be more opportunities to employ dry weather diversion for storm drain flows). Be sure to "apply changes"!
 
   ![Customize Stormwater Treatment](https://github.com/uo-lca/uo-lca.github.io/blob/master/img/id-storm-drain-splitter.png)
 
