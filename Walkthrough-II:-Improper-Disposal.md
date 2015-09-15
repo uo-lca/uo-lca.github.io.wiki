@@ -32,7 +32,7 @@ Each disposal route is a distinct unit process in the model. Therefore, we can u
 
 1. Now add the same processes again, but under your newly-created variant scenario.  For now, the processes from the model base case and the variant will have the same results.
 
-1. Finally, add the overall Informal Management fragment from the model base case and variant.  For now, the model base case and the variant will have the same results.
+1. Finally, add the overall Informal Management *fragment* from the model base case and variant scenarios.  For now, the model base case and the variant will have the same results.
 
   ![Alternative Case Processes](https://github.com/uo-lca/uo-lca.github.io/blob/master/img/id-comparison.png)
 
