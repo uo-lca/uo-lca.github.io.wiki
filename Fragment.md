@@ -5,7 +5,7 @@ A life cycle inventory fragment is a piece of a life cycle inventory model.  A f
 
 ![Fragment Sankey Diagram](https://github.com/uo-lca/uo-lca.github.io/blob/master/img/UOM-fragment.png)
 
-**A Fragment showing the top level of the Used Oil Management LCI model.**
+**A Fragment showing the top level of the Used Oil Management LCI model.**  Green nodes are sub-fragments, blue nodes are process instances, and orange nodes are inputs and outputs.
 
 ## Fragment Flows
 
