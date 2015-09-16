@@ -15,7 +15,7 @@ In 2009 the California Senate passed a law, known as SB 546, which changed how t
 Upon completion in July of 2013, 
 it was desirable for the resulting technical report to be accompanied by an interactive version of the inventory model that was created for the study. However, existing technologies fell short of the agency's requirements for transparency, cost, and ease of use. A new project was conceived to enable the study's results to be published openly and at zero cost to data users and members of the public. That project (DRR-13026) began in September, 2013 and concludes in September, 2015. 
 
-![Antelope](https://github.com/uo-lca/uo-lca.github.io/blob/master/img/antelope-small-AL.png) is the nickname of the deliverable software elements and specifications for that project.
+![Antelope](https://github.com/uo-lca/uo-lca.github.io/blob/master/img/antelope-small-AL.png) is the nickname of the deliverable software elements and specifications for that project.\*
 
 ## Home View
 
@@ -42,3 +42,4 @@ At the top of the screen is the Navigation Bar, which includes links to all the 
 
 At the far right edge of the navigation bar is a button to toggle the display of Information Boxes on every view.  These boxes provide contextual documentation of each element in the app.  Click the button to turn on info boxes.
 
+\* - Antelope logo by Anastasiya Lazareva
