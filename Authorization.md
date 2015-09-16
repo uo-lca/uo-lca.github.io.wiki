@@ -18,7 +18,7 @@ In order to access the tool with an authorization string, modify the URL in the 
 
 where the text 'my-passphrase' is replaced with the actual passphrase.  If the passphrase is found in the database, then the connection is linked to a particular "scenario group" and the user is allowed to create and edit scenarios in that group.
 
-The "sandbox" passphrase is the 7-letter string `4e49337`, providing access to a commons that includes access to a public scenario group.  
+The "sandbox" passphrase is the 7-letter string `4e49337`, providing access to a public scenario group.  
 
 ## Getting Authorized
 
